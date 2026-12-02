@@ -1,5 +1,47 @@
 [
   {
+    "repository": "Vonage/video-api-ai-skills",
+    "path": "plugins/vonage-video-api/skills/opentok-credentials/scripts/opentok-credentials-validator.sh",
+    "pattern": "api_key_hint",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/video-api-ai-skills",
+    "path": "plugins/vonage-video-api/skills/twilio-to-vonage-video-api-web/references/recipe-token-server.md",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/video-api-ai-skills",
+    "path": "plugins/vonage-video-api/skills/twilio-to-vonage-video-api-web/scripts/check-token.mjs",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/video-api-ai-skills",
+    "path": "plugins/vonage-video-api/skills/vonage-video-api-diagnostics/assets/minimal-repro.html",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/video-api-ai-skills",
+    "path": "plugins/vonage-video/skills/credentials-validator/SKILL.md",
+    "pattern": "api_key_hint",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/video-api-ai-skills",
+    "path": "plugins/vonage-video/skills/credentials-validator/scripts/opentok-credentials-validator.sh",
+    "pattern": "api_key_hint",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/video-api-ai-skills",
+    "path": "plugins/vonage-video/skills/credentials-validator/scripts/vonage-credentials-validator.sh",
+    "pattern": "private_key",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
     "repository": "Vonage/vonage-node-sdk",
     "path": "packages/auth/__tests__/__dataSets__/signature.ts",
     "pattern": "api_key_hint",
