@@ -1,29 +1,5 @@
 [
   {
-    "repository": "Vonage/gosrvlib",
-    "path": "pkg/awssecretcache/awssecretcache.go",
-    "pattern": "internal_host",
-    "note": "Potential match; secret material intentionally not stored."
-  },
-  {
-    "repository": "Vonage/vonage-cli",
-    "path": "__tests__/test.private.key",
-    "pattern": "private_key",
-    "note": "Potential match; secret material intentionally not stored."
-  },
-  {
-    "repository": "Vonage/vonage-cli",
-    "path": "__tests__/utils/coercePrivateKey.test.js",
-    "pattern": "private_key",
-    "note": "Potential match; secret material intentionally not stored."
-  },
-  {
-    "repository": "Vonage/vonage-cli",
-    "path": "src/ux/dumpAuth.js",
-    "pattern": "private_key",
-    "note": "Potential match; secret material intentionally not stored."
-  },
-  {
     "repository": "Vonage/video-api-ai-skills",
     "path": "plugins/vonage-video-api/skills/opentok-credentials/scripts/opentok-credentials-validator.sh",
     "pattern": "api_key_hint",
@@ -62,6 +38,30 @@
   {
     "repository": "Vonage/video-api-ai-skills",
     "path": "plugins/vonage-video/skills/credentials-validator/scripts/vonage-credentials-validator.sh",
+    "pattern": "private_key",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/gosrvlib",
+    "path": "pkg/awssecretcache/awssecretcache.go",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-cli",
+    "path": "__tests__/test.private.key",
+    "pattern": "private_key",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-cli",
+    "path": "__tests__/utils/coercePrivateKey.test.js",
+    "pattern": "private_key",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-cli",
+    "path": "src/ux/dumpAuth.js",
     "pattern": "private_key",
     "note": "Potential match; secret material intentionally not stored."
   },
