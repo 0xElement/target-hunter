@@ -76,6 +76,7 @@ akixi.vonage.com
 algo-billing-cluster-eu-west-1.qa.ai.vonage.com
 alpha.api-us-3.vonage.com
 alpha.vonage.com
+ama-test.cse.vonage.com
 ama.cse.vonage.com
 amp.vonage.com
 analytics.api.vbc.vonage.com
@@ -290,6 +291,7 @@ auswc09.vbcforteams.vonage.com
 auswc10.vbcforteams.vonage.com
 auth-eu.email-service.vonage.com
 auth-qa.vonage.com
+auth-sandbox.vonage.com
 auth-us.email-service.vonage.com
 auth-webhook.neru.kn.dev.serverless.vonage.com
 auth-webhook.neru.knative.dev.serverless.vonage.com
@@ -345,6 +347,8 @@ callblocking.internal-apps.vonage.com
 callcenter-1a.vonage.com
 callcenter-1b.vonage.com
 callcenter.vonage.com
+callingcard-beta.vonage.com
+callingcard.vonage.com
 canary.developer.vonage.com
 canary.sigma.vonage.com
 captiveportal-login.vonage.com
@@ -421,6 +425,7 @@ corp-jenkins.ite.vonage.com
 corpdirectory.uc.vonage.com
 cr.vonage.com
 credentials-api.credentials-api.kn.dev.serverless.vonage.com
+crt.vonage.com
 crucible.vonage.com
 cso.vonage.com
 csp-beta-downloads.vonage.com
@@ -441,6 +446,7 @@ deuwd02.vbcforteams.vonage.com
 dev-new-www.vonage.com
 dev-www.vonage.com
 dev.ai.vonage.com
+dev.api-us.vonage.com
 dev.logs.vonage.com
 dev.serverless.vonage.com
 dev.vivid.vonage.com
@@ -493,6 +499,7 @@ enterprisesms.vonage.com
 enterprisetraining.vonage.com
 epsilon.vonage.com
 espanol.blog.vonage.com
+espanol.callingcard.vonage.com
 espanol.ntm.secure.vonage.com
 espanol.secure.vonage.com
 espanol.subscribe.vonage.com
@@ -634,6 +641,7 @@ klas0-test.secure.vonage.com
 klas0-test.subscribe.vonage.com
 klas1-test.secure.vonage.com
 klas1-test.subscribe.vonage.com
+kr.subscribe.vonage.com
 kronos.vonage.com
 kwc.dashboard.vonage.com
 launchpad.vonage.com
@@ -664,19 +672,9 @@ lync.vonage.com
 lyncdiscover.vonage.com
 lyncdiscoverinternal.vonage.com
 m.icon.resources.vonage.com
-mail.aassa01.vbcforteams.vonage.com
-mail.aauea02.vbcforteams.vonage.com
 mail.admin.vonage.com
-mail.aeuwf01.vbcforteams.vonage.com
 mail.api.gunify.vonage.com
-mail.apse1.serverless.vonage.com
-mail.ausea02.vbcforteams.vonage.com
-mail.ausea31.vbcforteams.vonage.com
-mail.auswa03.vbcforteams.vonage.com
 mail.auth.vonage.com
-mail.dev.ai.vonage.com
-mail.idp.dev.vonage.com
-mail.qa.serverless.vonage.com
 mail1.fonts.resources.vonage.com
 mail1209.send.vonage.com
 mail2.internal-apps.vonage.com
@@ -691,6 +689,7 @@ me.vonage.com
 med13.vonage.com
 med14.vonage.com
 med15.vonage.com
+media.vonage.com
 meet.vonage.com
 meetings-alpha.vonage.com
 meetings.api-us.vonage.com
@@ -879,6 +878,7 @@ qa.developer.vonage.com
 qa.management.vonage.com
 qa.serverless.vonage.com
 qa.sigma.vonage.com
+qa.vb.vonage.com
 qa7.vbcpci.vonage.com
 queue-service.neru.kn.dev.serverless.vonage.com
 r.videoapi.vonage.com
@@ -894,6 +894,7 @@ receptionist.vonage.com
 recordings.vonage.com
 redesign.vonage.com
 refer.vonage.com
+refiera.vonage.com
 remote.fax-services.vonage.com
 remote.fonts.resources.vonage.com
 remote.vonage.com
@@ -1010,6 +1011,7 @@ storage.api-us.uc.vonage.com
 storage.api.vbc.vonage.com
 store.api.vonage.com
 store.auth.vonage.com
+storebeta.api.vonage.com
 stratamaverics-dev.ite.vonage.com
 stream.internal-apps.vonage.com
 studio-api-eu.ai.vonage.com
@@ -1022,10 +1024,12 @@ studio.vonage.com
 subscribe-service.vonage.com
 subscribe.test.vonage.com
 subscribe.vonage.com
+subscribe2.vonage.com
 supplier.vonage.com
 support.vonage.com
 surveys.vonage.com
 sydney-cl.logs.vonage.com
+sync.vonage.com
 talk.vonage.com
 teramind-dev-public.ite.vonage.com
 teramind-dev.ite.vonage.com
@@ -1095,6 +1099,7 @@ vbc-whatsapp-app.vonage.com
 vbc-whatsapp-provisoning.vonage.com
 vbc.vonage.com
 vbcdeveloper.vonage.com
+vbcforteams.vonage.com
 vbctraining.vonage.com
 vbetraining.vonage.com
 vbm.vonage.com
@@ -1157,6 +1162,7 @@ webmail.cc.vonage.com
 webmail.gunify.vonage.com
 webservices.alpha.vonage.com
 webservices.beta.vonage.com
+webservices.subscribe.vonage.com
 webservices.vonage.com
 wecanhelp.vonage.com
 wework.vonage.com
@@ -1195,15 +1201,8 @@ ww1.login.auth.vonage.com
 ww3.business.vonage.com
 ww6.business.vonage.com
 ww6.vonage.com
-www.aassa01.vbcforteams.vonage.com
-www.aauea02.vbcforteams.vonage.com
-www.aeuwf01.vbcforteams.vonage.com
 www.ai.vonage.com
 www.apps.gunify.vonage.com
-www.apse1.serverless.vonage.com
-www.ausea02.vbcforteams.vonage.com
-www.ausea31.vbcforteams.vonage.com
-www.auswa03.vbcforteams.vonage.com
 www.auth.vonage.com
 www.brand.vonage.com
 www.business.vonage.com
@@ -1214,11 +1213,11 @@ www.captiveportal.vonage.com
 www.cdr-ftps.vonage.com
 www.confirmorder.vonage.com
 www.cso.vonage.com
+www.dev.ai.vonage.com
 www.enterprise.vonage.com
 www.enterprisetraining.vonage.com
 www.example.qa.serverless.vonage.com
 www.hackathon.vonage.com
-www.idp.dev.vonage.com
 www.keeper-automator.ite.vonage.com
 www.kronos.vonage.com
 www.launchpadtest.vonage.com
@@ -1228,8 +1227,8 @@ www.ntm.secure.vonage.com
 www.partners.vonage.com
 www.premierbilling.vonage.com
 www.qa.ai.vonage.com
-www.qa.serverless.vonage.com
 www.recordings.vonage.com
+www.refer.vonage.com
 www.supplier.vonage.com
 www.teramind-dev-public.ite.vonage.com
 www.tm-pub.ite.vonage.com
