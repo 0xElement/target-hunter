@@ -1,7 +1,9 @@
 [
   {
     "repository": "Vonage/vonage-dotnet-sdk",
-    "error": "HTTP Error 504: Gateway Timeout"
+    "path": "Vonage.Test/Common/TestHelpers/TokenHelper.cs",
+    "pattern": "private_key",
+    "note": "Potential match; secret material intentionally not stored."
   },
   {
     "repository": "Vonage/vonage-java-code-snippets",
