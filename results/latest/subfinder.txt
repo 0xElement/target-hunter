@@ -689,7 +689,6 @@ m.icon.resources.vonage.com
 mail.aauea02.vbcforteams.vonage.com
 mail.admin.vonage.com
 mail.api.gunify.vonage.com
-mail.ausea02.vbcforteams.vonage.com
 mail.ausea31.vbcforteams.vonage.com
 mail.auth.vonage.com
 mail.dev.ai.vonage.com
@@ -1236,7 +1235,6 @@ ww6.vonage.com
 www.aauea02.vbcforteams.vonage.com
 www.ai.vonage.com
 www.apps.gunify.vonage.com
-www.ausea02.vbcforteams.vonage.com
 www.ausea31.vbcforteams.vonage.com
 www.auth.vonage.com
 www.brand.vonage.com

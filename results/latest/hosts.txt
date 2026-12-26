@@ -1,5 +1,9 @@
 911notification.vonage.com
 9gcommunications.vonage.com
+Clearpass.vonage.com
+Lyncdiscover.vonage.com
+LyncdiscoverInternal.vonage.com
+Orachkprint.vonage.com
 a.vonage.com
 aasea01.vbcforteams.vonage.com
 aassa01.vbcforteams.vonage.com
@@ -684,12 +688,12 @@ logs.vonage.com
 lp.vonage.com
 lync.vonage.com
 lyncdiscover.vonage.com
+lyncdiscoverInternal.vonage.com
 lyncdiscoverinternal.vonage.com
 m.icon.resources.vonage.com
 mail.aauea02.vbcforteams.vonage.com
 mail.admin.vonage.com
 mail.api.gunify.vonage.com
-mail.ausea02.vbcforteams.vonage.com
 mail.ausea31.vbcforteams.vonage.com
 mail.auth.vonage.com
 mail.dev.ai.vonage.com
@@ -1237,7 +1241,6 @@ ww6.vonage.com
 www.aauea02.vbcforteams.vonage.com
 www.ai.vonage.com
 www.apps.gunify.vonage.com
-www.ausea02.vbcforteams.vonage.com
 www.ausea31.vbcforteams.vonage.com
 www.auth.vonage.com
 www.brand.vonage.com
