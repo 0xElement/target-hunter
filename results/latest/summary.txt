@@ -1,7 +1,7 @@
 Target: vonage.com
-Run: 2026-12-26_08-46-46
-Hosts: 1303
-Live services: 364
-JS/endpoints: 310563
+Run: 2026-12-27_08-57-43
+Hosts: 1628
+Live services: 374
+JS/endpoints: 312373
 
 Automation is reconnaissance/passive discovery only.
