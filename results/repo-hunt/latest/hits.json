@@ -1,5 +1,11 @@
 [
   {
+    "repository": "Vonage/vonage-node-sdk",
+    "path": "packages/auth/__tests__/__dataSets__/signature.ts",
+    "pattern": "api_key_hint",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
     "repository": "Vonage/vonage-skills",
     "path": ".claude-plugin/plugin.json",
     "pattern": "internal_host",
@@ -20,6 +26,24 @@
   {
     "repository": "Vonage/vonage-skills",
     "path": "skills/vonage-account-setup/agents/openai.yaml",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-skills",
+    "path": "skills/vonage-application-setup/agents/openai.yaml",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-skills",
+    "path": "skills/vonage-audit/agents/openai.yaml",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-skills",
+    "path": "skills/vonage-auth/agents/openai.yaml",
     "pattern": "internal_host",
     "note": "Potential match; secret material intentionally not stored."
   },
@@ -61,6 +85,12 @@
   },
   {
     "repository": "Vonage/vonage-skills",
+    "path": "skills/vonage-messages-rcs/agents/openai.yaml",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-skills",
     "path": "skills/vonage-messages-send/agents/openai.yaml",
     "pattern": "internal_host",
     "note": "Potential match; secret material intentionally not stored."
@@ -91,6 +121,12 @@
   },
   {
     "repository": "Vonage/vonage-skills",
+    "path": "skills/vonage-opt-out-assist/agents/openai.yaml",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-skills",
     "path": "skills/vonage-platform-overview/agents/openai.yaml",
     "pattern": "internal_host",
     "note": "Potential match; secret material intentionally not stored."
@@ -103,6 +139,12 @@
   },
   {
     "repository": "Vonage/vonage-skills",
+    "path": "skills/vonage-sandbox-testing/agents/openai.yaml",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-skills",
     "path": "skills/vonage-sdks-and-tools/agents/openai.yaml",
     "pattern": "internal_host",
     "note": "Potential match; secret material intentionally not stored."
@@ -110,6 +152,18 @@
   {
     "repository": "Vonage/vonage-skills",
     "path": "skills/vonage-sip/agents/openai.yaml",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-skills",
+    "path": "skills/vonage-verification-advisor/agents/openai.yaml",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-skills",
+    "path": "skills/vonage-verify-otp/agents/openai.yaml",
     "pattern": "internal_host",
     "note": "Potential match; secret material intentionally not stored."
   },
@@ -128,6 +182,12 @@
   {
     "repository": "Vonage/vonage-skills",
     "path": "skills/vonage-voice-calls/agents/openai.yaml",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-skills",
+    "path": "skills/vonage-voice-ncco/agents/openai.yaml",
     "pattern": "internal_host",
     "note": "Potential match; secret material intentionally not stored."
   },
@@ -169,6 +229,24 @@
   },
   {
     "repository": "Vonage/vonage-python-sdk",
+    "path": "application/tests/data/create_application_basic.json",
+    "pattern": "private_key",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-python-sdk",
+    "path": "http_client/tests/data/dummy_private_key.txt",
+    "pattern": "private_key",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-python-sdk",
+    "path": "http_client/tests/test_auth.py",
+    "pattern": "jwt",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-python-sdk",
     "path": "jwt/tests/data/private_key.txt",
     "pattern": "private_key",
     "note": "Potential match; secret material intentionally not stored."
@@ -181,8 +259,20 @@
   },
   {
     "repository": "Vonage/vonage-python-sdk",
+    "path": "network_auth/tests/test_network_auth.py",
+    "pattern": "jwt",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-python-sdk",
     "path": "network_number_verification/tests/data/token_request.json",
     "pattern": "jwt",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-ruby-sdk",
+    "path": "test/private_key.txt",
+    "pattern": "private_key",
     "note": "Potential match; secret material intentionally not stored."
   },
   {
@@ -193,8 +283,26 @@
   },
   {
     "repository": "Vonage/video-api-ai-skills",
+    "path": "plugins/vonage-video-api/skills/opentok-credentials/scripts/opentok-credentials-validator.sh",
+    "pattern": "api_key_hint",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/video-api-ai-skills",
     "path": "plugins/vonage-video-api/skills/twilio-to-vonage-video-api-web/references/recipe-token-server.md",
     "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/video-api-ai-skills",
+    "path": "plugins/vonage-video-api/skills/twilio-to-vonage-video-api-web/scripts/check-token.mjs",
+    "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/video-api-ai-skills",
+    "path": "plugins/vonage-video-api/skills/vonage-video-api-account-setup/SKILL.md",
+    "pattern": "private_key",
     "note": "Potential match; secret material intentionally not stored."
   },
   {
@@ -207,6 +315,12 @@
     "repository": "Vonage/video-api-ai-skills",
     "path": "plugins/vonage-video-api/skills/vonage-video-api-diagnostics/assets/minimal-repro.html",
     "pattern": "internal_host",
+    "note": "Potential match; secret material intentionally not stored."
+  },
+  {
+    "repository": "Vonage/vonage-cli",
+    "path": "__tests__/test.private.key",
+    "pattern": "private_key",
     "note": "Potential match; secret material intentionally not stored."
   },
   {
