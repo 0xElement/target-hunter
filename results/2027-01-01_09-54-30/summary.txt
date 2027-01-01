@@ -1,0 +1,7 @@
+Target: vonage.com
+Run: 2027-01-01_09-54-30
+Hosts: 1617
+Live services: 383
+JS/endpoints: 309856
+
+Automation is reconnaissance/passive discovery only.
